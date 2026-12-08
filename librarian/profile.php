@@ -2,7 +2,7 @@
 require_once '../includes/header.php';
 require_once '../config/database.php';
 require_once '../includes/functions.php';
-redirectIfNotLibrarian();
+redirectIfNotLoggedIn();
 
 $user = getCurrentUser($pdo);
 $message = '';

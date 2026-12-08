@@ -72,7 +72,7 @@ function redirectToDashboard($role) {
         
         .login-container {
             width: 100%;
-            max-width: 950px;
+            max-width: 950px;   
         }
         
         .login-card {
